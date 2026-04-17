@@ -23,7 +23,7 @@ function App() {
       <WhyChoose />
       <Fleet />
       <Contact />
-      <Footer />
+      <Footer scrollToSection={scrollToSection}/>
     </div>
   );
 }
