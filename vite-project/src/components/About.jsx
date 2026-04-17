@@ -4,8 +4,7 @@ function About() {
     <section id="about" className="p-10 bg-gray-100">
 
         <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
-
-          {/* LEFT - IMAGE */}
+          
           <div className='relative border-2'>
             <img
               src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgbdMq4TykbgzLembKgQSyL67OaTqVPADI4A&s"
@@ -20,7 +19,6 @@ function About() {
             </div>
           </div>
 
-          {/* RIGHT - TEXT */}
           <div>
             <h2 className="text-3xl font-bold mb-4 text-blue-600">
               About Us
