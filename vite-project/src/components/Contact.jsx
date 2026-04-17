@@ -5,7 +5,6 @@ function Contact(){
 
         <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
 
-          {/* LEFT SIDE (Tera content) */}
           <div>
             <h2 className="text-2xl font-bold mb-4">Contact Us</h2>
             <p>Email: info@harishtravels.com</p>
@@ -16,7 +15,6 @@ function Contact(){
             </button>
           </div>
 
-          {/* RIGHT SIDE (Form ya kuch aur) */}
           <div className="bg-white p-6 rounded-lg text-black">
             <input
               type="text"
